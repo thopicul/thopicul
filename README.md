@@ -14,14 +14,11 @@ I'm interested in embedded systems, firmware engineering, digital hardware desig
 
 ## Featured Projects
 
-### ESP32 Wireless Robotic Arm
-Browser-based control of six servo motors using ESP32, UART, PWM, and forward and inverse kinematics.
+- **[ESP32 Wireless Robotic Arm](https://github.com/thopicul/esp32-robotic-arm-controller)** — Wireless servo control, UART communication, PWM, and robotic kinematics.
 
-### FPGA-Based Digital Stopwatch
-Verilog-based stopwatch implemented on an Artix-7 FPGA with 10 ms timing resolution, FSM control, and functional verification.
+- **[FPGA Digital Stopwatch](https://github.com/thopicul/fpga-digital-stopwatch)** — Verilog-based stopwatch with FSM control, 10 ms timing resolution, and functional verification.
 
-### EzCall
-Height-adjustable elevator control panel designed to improve accessibility through mechanical design, 3D printing, and sensor-based actuation.
+- **[EzCall](https://github.com/thopicul/ezcall-accessible-elevator)** — Automated height-adjustable elevator control panel featuring CAD design, 3D printing, and electromechanical prototyping.
 
 ## Experience
 
